@@ -194,7 +194,7 @@ create table baggage(
 -- PAYMENT is a weak entity; identified by booking_id + payment_id
 create table payment(
 payment_id   SERIAL      PRIMARY KEY,
-amount     DECIMAL(10,2)  NOT NULL CHECK (amount > 0),
+amount     DECIMAL(10,2)  NOT NULL CHECK (amount >= 0),
 method      varchar(15)     NOT NULL CHECK (method in ('credit_card','upi','net_banking','cash')) ,
 payment_date   timestamp       NOT NULL DEFAULT CURRENT_TIMESTAMP,
 status      varchar(10)     NOT NULL CHECK (status in ('paid','pending','refunded','failed')) ,

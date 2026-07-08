@@ -1,18 +1,19 @@
-Course       : IT214 - Database Management Systems
-University   : Dhirubhai Ambani University (DA-IICT)
-Semester     : Winter 2026
-Project      : SkyLink - Airport Management System
+-- Course       : IT214 - Database Management Systems
+-- University   : Dhirubhai Ambani University (DA-IICT)
+-- Semester     : Winter 2026
+-- Project      : SkyLink - Airport Management System
 
 
-Project Team:
-  Jhanvi Barot - 202401076
-  Om Pandya - 202401136
-  Het Lathiya - 202401104
-  Rushiraj Navar - 202401127
+-- Project Team:
+--   Jhanvi Barot - 202401076
+--   Om Pandya - 202401136
+--   Het Lathiya - 202401104
+--   Rushiraj Navar - 202401127
 
 
 
 SET search_path TO aerovault;
+
 
 -- =============================================================================
 -- 1. AIRPORTS  (5 airports)
